@@ -1,8 +1,8 @@
 {
-    "version":  "0.13.1",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.13.1/Tachuller.pck",
-    "sha256":  "7ce50179236b4c819a9e7ffafae440f2219188983390f8f0650f4f0ba5905d1b",
-    "size":  6844824,
-    "notes":  "Les boutons et les menus sont plus sobres : les petits symboles qui ne servaient à rien sont partis.\nLa page d\u0027export dit maintenant en toutes lettres ce qui est une note, un lien ou un fichier.",
+    "version":  "0.13.2",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.13.2/Tachuller.pck",
+    "sha256":  "ffd344e3088b62e740a84e7a6493652bd6f56cec2820c8443e3a8c6ee568d705",
+    "size":  6850324,
+    "notes":  "Avant d\u0027ouvrir une pièce jointe qui est un programme ou un document avec macros, Tachüller te demande si tu es sûre.\nLes fichiers joints gardent leur avertissement « téléchargé d\u0027internet », et une sauvegarde importée ne peut plus pointer vers d\u0027autres fichiers du PC.\nLes mises à jour sont mieux vérifiées, et une mise à jour qui n\u0027arrive pas à s\u0027installer ne bloque plus le démarrage.",
     "date":  "2026-12-09"
 }
