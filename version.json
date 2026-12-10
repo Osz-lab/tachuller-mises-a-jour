@@ -1,9 +1,9 @@
 {
-    "version":  "0.15.0",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.15.0/Tachuller.pck",
-    "sha256":  "b22c9cfa4a543e446b6e0411e66d1b25796dbcac498c9a0b13cc13d935ed4e33",
-    "sig":  "TyWNTTSmrxP+D/MPKOdleVLktuwjhxV2zu1w33K7zd/UdV3PcK8Q8G8j+MjLvfhqJ4pV736ABLDJo2D5Si8pDJiZbvP9VKZQcUi/5tsni2FkR74ygaNfSNGbYs5e62l/elOvjYpHyuXzu7BGfjH+Up6CI1+LhkodDHeRxW2m2UgTp0H2MQ9ujED9r8omiegtWWxonLtIUUOaahuB9GeB1fwc3WlYS0/8s3iFgAqRaEhycIDtp83ijpZ+SUIzTv10WesLF+MCI4dLD/9nLZOqq60aQDeAJrboSsmiV2Ta+PSgfRGL2woK6zemy5tQyssVAnVTrJ1bJYl1dpUqzjfzcrx1L3imTVAf5umwMHa0Rv6EtHd8kIT3fa7SizqvlBR9PAbxRHWjfPpeJziY4wJwCRu2gEVZw/TAhhnPxA5k0D1ECv3GDpTtjTlzbGcO3yTdsI7hEw5HiFEuO5wSfUElRyMLkJP/mcUMWmhHWIa1ktP6bNwQCoSq8W4W+/E4eHeP",
-    "size":  6976352,
-    "notes":  "- Le Plan 2027 s\u0027importe dans Tachüller : colle son récap, ou glisse sa sauvegarde. Chaque action devient une carte, et réimporter met à jour sans doublon.\n- Le bouton Rétroplanning de la checklist date les étapes d\u0027une campagne à rebours depuis le lancement, sans tomber un week-end.\n- Un rappel peut aussi prévenir une heure avant ou la veille, et une notification se repousse d\u0027une heure avec « Plus tard ».\n- Une liste collée dans l\u0027ajout rapide donne une carte par ligne.\n- Une recherche qu\u0027on refait souvent s\u0027enregistre avec l\u0027étoile à côté de la recherche.\n- Les mises à jour sont maintenant signées : une fausse mise à jour serait refusée.\n- Les statistiques et le rapport du mois sont mis de côté pour l\u0027instant : c\u0027est le Plan 2027 qui suit les chiffres.",
+    "version":  "0.15.1",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.15.1/Tachuller.pck",
+    "sha256":  "08220aec1cf42f9ae2d8efe92a1bb7c33b44074ec5f9981d442fef8977639062",
+    "sig":  "pFziuVCT86Q/e4HQ03KgUdWq6tw3kkwT4tiqSbXzwzpVnh0kmZ1LgjKh6rC2M3RVJqyKM3L6qHhBiOYfWyx4OC1GyqddXxtXUv3UfRoYPwFBxzZLuDtH+9BGRUkpJixwwgU9qIcvh8fiIVicKQRg4C3XCgcpcdVlKhWfKxFELF1QrLzNJLEVKvmVCGGXUM7j18nu0pKTEAeH6EAhtR8gLEL/L+Vuqlfz781opDyi8fqJYXxEF24mPdZECHclSo4wR0jtqIW+ZYO+ldPjrhD+mBXOMMxGjZW4wwRwAYmiKeb0/nuyR7ilTV2FZeGm12mfTGN7HxiOsweQc+sUB+uQsojDVS2KJVGnzcQHP4DUOrgPwLqF7t9OYLeK1YYwgnXKIc0Lw8KouOe0HBFWXn/Yq1nlnX3inT+Xn0h1TDaXQ2W6U8sh93vlZWSkvfw6O1Pu3ltEPHZBTe8xfMJIujsq2hsahS+GQF8XRvSC1Whi+02dcw/b2JEvtpFzxNCFcjfF",
+    "size":  6976928,
+    "notes":  "- Tachüller va à l\u0027essentiel : la validation par le chef, la grille Instagram, les compteurs de caractères, la médiathèque et les modèles de cartes sont mis de côté pour l\u0027instant.",
     "date":  "2026-12-10"
 }
