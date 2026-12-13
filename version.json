@@ -1,9 +1,9 @@
 {
-    "version":  "0.15.1",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.15.1/Tachuller.pck",
-    "sha256":  "08220aec1cf42f9ae2d8efe92a1bb7c33b44074ec5f9981d442fef8977639062",
-    "sig":  "pFziuVCT86Q/e4HQ03KgUdWq6tw3kkwT4tiqSbXzwzpVnh0kmZ1LgjKh6rC2M3RVJqyKM3L6qHhBiOYfWyx4OC1GyqddXxtXUv3UfRoYPwFBxzZLuDtH+9BGRUkpJixwwgU9qIcvh8fiIVicKQRg4C3XCgcpcdVlKhWfKxFELF1QrLzNJLEVKvmVCGGXUM7j18nu0pKTEAeH6EAhtR8gLEL/L+Vuqlfz781opDyi8fqJYXxEF24mPdZECHclSo4wR0jtqIW+ZYO+ldPjrhD+mBXOMMxGjZW4wwRwAYmiKeb0/nuyR7ilTV2FZeGm12mfTGN7HxiOsweQc+sUB+uQsojDVS2KJVGnzcQHP4DUOrgPwLqF7t9OYLeK1YYwgnXKIc0Lw8KouOe0HBFWXn/Yq1nlnX3inT+Xn0h1TDaXQ2W6U8sh93vlZWSkvfw6O1Pu3ltEPHZBTe8xfMJIujsq2hsahS+GQF8XRvSC1Whi+02dcw/b2JEvtpFzxNCFcjfF",
-    "size":  6976928,
-    "notes":  "- Tachüller va à l\u0027essentiel : la validation par le chef, la grille Instagram, les compteurs de caractères, la médiathèque et les modèles de cartes sont mis de côté pour l\u0027instant.",
-    "date":  "2026-12-10"
+    "version":  "0.16.0",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.16.0/Tachuller.pck",
+    "sha256":  "d183726383315b6865f19f11e1736744d55259612f74b1af8b225e8d591cb84f",
+    "sig":  "bj1Y7YzlH4CFqQH1Wku4ja6O8ZQKILgwrkoQ/X4K1sKQs+ret2L4xUSnBrK9bYpoBS16FZeE/0OrKK2JB8jTV6INewI0/gKz8eRlK+BB4hoEGgew7dlbc6UqHQvFdY+eOPD/RYYVCkiRwhQKMV1qxdwmxJIfhCefRL1XnfsYKLuFWj+7bnowLwkmSs6LyWWoVLL0hxJcqhEhDkeR3Ig2avnN7GnohDKA/NPSe+c1dceWpT73oa8Wmqg2wVDRCj1MIj14c38trvyPpAMPEjkmak+K24uv3suxqofwMNhyUmWNMnv6E+0N+Q5jdBlzpwkWxgWvcdCvnSM3CYCCA0aiZbGkG08P82KlP82hLRkOfGjy8N2bAh5jteDWfTIHiFWHL02xiK65XvpERZPppyPzA1hv8DlKfgDPF+H3MON6lE0+b7V6dOJgl4bOVbpcGk/YrCvNxlPtwuIe/H3RqhrAPk/UpOynLNrI7mfE0CwabP6/vgTsU2T/OQ9cFZCxM3GE",
+    "size":  9643156,
+    "notes":  "- Le Plan de l\u0027année a son onglet : actions, KPI, budget et objectifs. Une action peut devenir une tâche, et si tu changes le titre ou la date d\u0027un côté, l\u0027autre suit.\n- Nouvelle vue « Ma journée » : tout ce qu\u0027il y a à faire aujourd\u0027hui sur un seul écran, dans l\u0027ordre que tu veux.\n- Les statistiques, le rapport du mois et les outils pour les réseaux sont de retour.\n- Dans une colonne, tu peux ajouter des titres pour trier tes cartes.\n- Le petit carnet gagne des pétales quand tu avances. Clique dessus pour lui choisir une tenue ou voir tes médailles. Si ça ne te dit rien, ça se coupe dans le menu, Affichage et réglages.\n- Le menu est rangé par thèmes, et une visite guidée t\u0027y attend si tu veux faire le tour.",
+    "date":  "2026-12-13"
 }
