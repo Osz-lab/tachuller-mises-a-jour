@@ -1,9 +1,9 @@
 {
-    "version":  "0.16.0",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.16.0/Tachuller.pck",
-    "sha256":  "d183726383315b6865f19f11e1736744d55259612f74b1af8b225e8d591cb84f",
-    "sig":  "bj1Y7YzlH4CFqQH1Wku4ja6O8ZQKILgwrkoQ/X4K1sKQs+ret2L4xUSnBrK9bYpoBS16FZeE/0OrKK2JB8jTV6INewI0/gKz8eRlK+BB4hoEGgew7dlbc6UqHQvFdY+eOPD/RYYVCkiRwhQKMV1qxdwmxJIfhCefRL1XnfsYKLuFWj+7bnowLwkmSs6LyWWoVLL0hxJcqhEhDkeR3Ig2avnN7GnohDKA/NPSe+c1dceWpT73oa8Wmqg2wVDRCj1MIj14c38trvyPpAMPEjkmak+K24uv3suxqofwMNhyUmWNMnv6E+0N+Q5jdBlzpwkWxgWvcdCvnSM3CYCCA0aiZbGkG08P82KlP82hLRkOfGjy8N2bAh5jteDWfTIHiFWHL02xiK65XvpERZPppyPzA1hv8DlKfgDPF+H3MON6lE0+b7V6dOJgl4bOVbpcGk/YrCvNxlPtwuIe/H3RqhrAPk/UpOynLNrI7mfE0CwabP6/vgTsU2T/OQ9cFZCxM3GE",
-    "size":  9643156,
-    "notes":  "- Le Plan de l\u0027année a son onglet : actions, KPI, budget et objectifs. Une action peut devenir une tâche, et si tu changes le titre ou la date d\u0027un côté, l\u0027autre suit.\n- Nouvelle vue « Ma journée » : tout ce qu\u0027il y a à faire aujourd\u0027hui sur un seul écran, dans l\u0027ordre que tu veux.\n- Les statistiques, le rapport du mois et les outils pour les réseaux sont de retour.\n- Dans une colonne, tu peux ajouter des titres pour trier tes cartes.\n- Le petit carnet gagne des pétales quand tu avances. Clique dessus pour lui choisir une tenue ou voir tes médailles. Si ça ne te dit rien, ça se coupe dans le menu, Affichage et réglages.\n- Le menu est rangé par thèmes, et une visite guidée t\u0027y attend si tu veux faire le tour.",
+    "version":  "0.17.0",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.17.0/Tachuller.pck",
+    "sha256":  "fae35cd2261bffa3f354d7387e160bdc710eb4211be147de4fa193b9e29e7c3f",
+    "sig":  "TS9/8vT8kf4CMddW8sFKGxhDau37FQI3kjmyqRPAnk6GyRl4ZnMCDR3pF76fm/NnSq9jKHlCSRYzxjtqsBy9zs6E9Y304V+PD3hpB/8hfRU3LPdxaXKyRp2TMKnTyK/jq4yKXeSj8GjzM3fBwPUOnpLMeRI7Mki69DXtKttrgKqNPq8XJXGVl+zkO8Q2fTUJaAfVgX7eiCmLJ2rm4KgheI9Kq0vxK7B0183htokBEUCGiaRktL3U+mW6eRjbFY4I2hgKOMnIKkl4bspghrFZEtHI4hVxSHroSHKPjhbD50SgDFU7tPV5gfeRbEt6l7U/TmlfP4kH9pVQFKSiWj1bs2efrUeqg2vupks0Ae5RsSfIM+SKR5NpCCOisrpiTV7uy7oEloXAPR4cVgpm9Qin16DoUPnxTh06o5ABh46nN1B2BZlWHoyJ0rVLkXWBGXp7ETdaQNGWCnuvfvMfXCLS87sko5PCALgIKXGOzYVZhr8pFZvjJHOjGfAR22GE9yPq",
+    "size":  9731940,
+    "notes":  "- Nouveau dans le Plan : les campagnes. Noël, un salon, un lancement : les tâches, les newsletters, les publicités et le budget au même endroit.\n- Une campagne finie a son bilan, prêt à envoyer. Et « Refaire » la recopie à de nouvelles dates.\n- La présentation du Plan peut montrer le bilan des campagnes.\n- La visite guidée est complète : une partie par onglet, tu choisis ce que tu veux apprendre. Elle est dans le menu, Visite guidée.",
     "date":  "2026-12-13"
 }
