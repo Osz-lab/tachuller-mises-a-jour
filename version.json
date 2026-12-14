@@ -1,9 +1,9 @@
 {
-    "version":  "0.18.3",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.3/Tachuller.pck",
-    "sha256":  "cbdfb2219e51667a29212d69c816c661016082f7934fb512a53ae1b6d4ef22de",
-    "sig":  "MVxbXxwpPB+7PM4+u6+wX0WLVItZ1lnq5K3FJlFJHaMip054qUdKLKEKs8Lv2TQmqbXrgIIBnTuQi8TfTgu015TYBq0/cAtZ/wEwwvJi7FwfnbvTeE7EnY33SiT25WGaQfJ6SZib8kz9Eey9jj0Xyek4azvyWWjKDbpNBHewEl8PEinpO0kOOl/RexGiFYMXLHw1k5uOQ8UiNKxzsEU6i/Ym/66DQbowA7Cxxzxwfy0IxLlamO5Zpx7J4tGJG+mDEWb8tNftlu8zzaQmvqeapcDqkG/v0HgVKzDseBJ6xQcKC23VLIB72K2q9n1U1LOzR59nEt3SlngFtcYF8FQn495kWB71l/kv1SQAkcF+3rSY2tiYge047QZxorZcIaTR1BvEH7/NPkliwPddDEvu8J+LHQVaX4ICtEprZorWURjzubgrMM5Ccnz+kZnbHY96boM3PrBzsUVKO4CUprPCaRAXFIp9gKjWLP2SReZztDWr6aSmpzsrLMdlyinCyp5M",
-    "size":  10185520,
-    "notes":  "- Le clic droit dans un champ affiche un menu en français : Couper, Copier, Coller... Le choix d\u0027une couleur aussi.\r\n- Le rappel des KPI à remplir pense maintenant à Presse, Partenariats et Autres. Il les oubliait.\r\n- Dans le Plan, la zone rose sous une courbe ne disparaît plus quand un chiffre est tout en bas.",
+    "version":  "0.18.4",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.4/Tachuller.pck",
+    "sha256":  "a02ab39cba284c34e2f2c981686204e722352c10ba395d19d9790ef8f1884239",
+    "sig":  "afW5ilgZ3XwQdHja6ENbVM7uddYZfJrQ5Iw0DLWt+GJfBdO5iusEU8EGZ3VU/uUim8gyDv4OUb7B2UT6rC6pD1zDIEK6otKVY2F6hbRSWdL4yKcSDD7C5iS/yLSgD1Mo5c5isjfi50IBmIjb/J2/uq97u/RHeWtub2BWzQAAldql6SyH3qiLRKjkOljEkACpXqSABuD1OJjZJ8feM1jw8NAt6K9T+np8ql191CWR+vMe+krC9X2E4iS1TqMlsGmM1w0TXrH0/gMsJ927xXzJEJvmA+9xME/iSo0pOJgnMJUN5t1peGASFe1K7joojRcUVktN/rsRtMt/kj/UqscI1/Up1dgIFmlYHNbx1xFbhWVxdZWm36L8TuUWe41vOvx66xXuTY65butVjIfLIUvBrdOoU3DFdCQy4LyhoKhw+NX1RdQwcS9pJvs0i8uDp/uStgBZhJGw2eSQKDBcemXL7o5+KOJUnb97IDtVt2Banl+CR32UYCbZRbCCZyREa9xN",
+    "size":  10187632,
+    "notes":  "- Dans une checklist, passe la souris sur une ligne : « en carte » en fait une vraie carte, juste en dessous.\r\n- Dans une carte, « Notes » s\u0027appelle maintenant « Commentaires ». Tu peux corriger un commentaire déjà écrit, il garde sa date. Ctrl+Entrée l\u0027ajoute.\r\n- Un commentaire commencé n\u0027est plus perdu si tu fermes la carte sans l\u0027ajouter.",
     "date":  "2026-12-14"
 }
