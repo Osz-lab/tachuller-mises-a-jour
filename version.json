@@ -1,9 +1,9 @@
 {
-    "version":  "0.18.2",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.2/Tachuller.pck",
-    "sha256":  "21d007dfb49b4e7a84467304d0221275988d56a7baf01387563ff567601458e1",
-    "sig":  "ZMyJPhi1g0v2EmvmqHpG5tgcdKC7wASuc7UtPKohrcngdKLLA1UlxNth7BbyfppsyKsvGx07t1we7Q6kX1ElM1jvkRpI7TL1PQeCNqrN2HoRgbpNBbXRaFjekYSS14Pi34XG1jRuhKZjqaBF3ZAVtfIiC7OlK7tkiNWpSJmb3cTNpMIpLjcIufNtRTqrAUh37jy62hz8XEEXe9Wc/1nKcUJZNoW92zWpklUdmb2pBUVZmh9aXNrXI1Il2iPdYPmS9Ka2NFds3AhUBTdkGYDOvNAskfkuW1+A41xiB2XSUByGWmTnGbEB88TF67egA8f5Ah47i6+Ff0cWLP215CX0pbL1oDpStZVN7thDz7aEGg8+jt+DRUgyaQTmnQNR6tzbS6DO3gGMkINfSSoyLFyRRZrr5rECSDpBZUmWHGrL6NayfU+HwixaxfzmcrYil7fWYt7F7jVYuXtDqAZJpJ/llpVVPEosNN5ZPF5wBZ3NObq2wTAUaFSdEaX8yuSpYUq6",
-    "size":  10171192,
-    "notes":  "- Un clic à côté referme le champ où tu écris : le nom d\u0027une colonne, « Ajouter une carte », « Ajouter une liste ». Avant, il restait actif.",
+    "version":  "0.18.3",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.3/Tachuller.pck",
+    "sha256":  "cbdfb2219e51667a29212d69c816c661016082f7934fb512a53ae1b6d4ef22de",
+    "sig":  "MVxbXxwpPB+7PM4+u6+wX0WLVItZ1lnq5K3FJlFJHaMip054qUdKLKEKs8Lv2TQmqbXrgIIBnTuQi8TfTgu015TYBq0/cAtZ/wEwwvJi7FwfnbvTeE7EnY33SiT25WGaQfJ6SZib8kz9Eey9jj0Xyek4azvyWWjKDbpNBHewEl8PEinpO0kOOl/RexGiFYMXLHw1k5uOQ8UiNKxzsEU6i/Ym/66DQbowA7Cxxzxwfy0IxLlamO5Zpx7J4tGJG+mDEWb8tNftlu8zzaQmvqeapcDqkG/v0HgVKzDseBJ6xQcKC23VLIB72K2q9n1U1LOzR59nEt3SlngFtcYF8FQn495kWB71l/kv1SQAkcF+3rSY2tiYge047QZxorZcIaTR1BvEH7/NPkliwPddDEvu8J+LHQVaX4ICtEprZorWURjzubgrMM5Ccnz+kZnbHY96boM3PrBzsUVKO4CUprPCaRAXFIp9gKjWLP2SReZztDWr6aSmpzsrLMdlyinCyp5M",
+    "size":  10185520,
+    "notes":  "- Le clic droit dans un champ affiche un menu en français : Couper, Copier, Coller... Le choix d\u0027une couleur aussi.\r\n- Le rappel des KPI à remplir pense maintenant à Presse, Partenariats et Autres. Il les oubliait.\r\n- Dans le Plan, la zone rose sous une courbe ne disparaît plus quand un chiffre est tout en bas.",
     "date":  "2026-12-14"
 }
