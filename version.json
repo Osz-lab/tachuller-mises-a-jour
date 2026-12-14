@@ -1,9 +1,9 @@
 {
-    "version":  "0.18.1",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.1/Tachuller.pck",
-    "sha256":  "e4f42cad7de3dad64cec4257783d31d7377efe60a4a0d90915c2a9d73ea5d772",
-    "sig":  "NB1VMZUnvUjiVeteAp4+MuSFoPzX0GBrTTCeiWpQzHk21Mc0IDrP/wOUDN1KZiOHn67fcoNYaiwadSw9Onh0iQZZWkkyf1DpMp/T8OKvs7cDs87VOkvLyI7B+lapv9hm8rrAU7vBB2pIoQdWVqab3r9+yi5BfkuoCl2reHMjUS6WrjImYrc76ylHc38mqe8Dp+EGpFjs6kPS6MHDXlgvLZ4qnlMZs6ggZXe6MAGTdUXeh6t5BTjlEZ9GQ9i1oC0ZgQZh0N81g9GDw7jwm2D2GVa+etiXPXTJIv99/Cw+5cNfBZrN7PTYcY2rbovYb8QikRLhy3aVhVTgU9wOadw4fe5Ne1rrUg1cJ39I6+RKyYq3hh5Nyz00jyzOk5HxyQNPxdsQ3cD/QX0tHFCmWuh6tKWbRIO3FFnTontGy9lTwdbLj40q2P4ZDEW6zCodZZQHl2LBNV3L0h8zqYA8lvZqE9GcUnA4upo9UqD0oBkefQLMFiVMlo+FFpe8TzFvnPSd",
-    "size":  10170264,
-    "notes":  "- Une nouvelle carte est créée seulement quand tu cliques sur « Valider ». Avec Échap ou un clic à côté, elle n\u0027existe pas. Si tu avais commencé à écrire, un message te propose de la reprendre.\n- La couleur d\u0027un titre de colonne se choisit librement, comme pour les campagnes : les trois points du titre, puis Couleur.",
+    "version":  "0.18.2",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.2/Tachuller.pck",
+    "sha256":  "21d007dfb49b4e7a84467304d0221275988d56a7baf01387563ff567601458e1",
+    "sig":  "ZMyJPhi1g0v2EmvmqHpG5tgcdKC7wASuc7UtPKohrcngdKLLA1UlxNth7BbyfppsyKsvGx07t1we7Q6kX1ElM1jvkRpI7TL1PQeCNqrN2HoRgbpNBbXRaFjekYSS14Pi34XG1jRuhKZjqaBF3ZAVtfIiC7OlK7tkiNWpSJmb3cTNpMIpLjcIufNtRTqrAUh37jy62hz8XEEXe9Wc/1nKcUJZNoW92zWpklUdmb2pBUVZmh9aXNrXI1Il2iPdYPmS9Ka2NFds3AhUBTdkGYDOvNAskfkuW1+A41xiB2XSUByGWmTnGbEB88TF67egA8f5Ah47i6+Ff0cWLP215CX0pbL1oDpStZVN7thDz7aEGg8+jt+DRUgyaQTmnQNR6tzbS6DO3gGMkINfSSoyLFyRRZrr5rECSDpBZUmWHGrL6NayfU+HwixaxfzmcrYil7fWYt7F7jVYuXtDqAZJpJ/llpVVPEosNN5ZPF5wBZ3NObq2wTAUaFSdEaX8yuSpYUq6",
+    "size":  10171192,
+    "notes":  "- Un clic à côté referme le champ où tu écris : le nom d\u0027une colonne, « Ajouter une carte », « Ajouter une liste ». Avant, il restait actif.",
     "date":  "2026-12-14"
 }
