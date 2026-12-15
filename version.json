@@ -1,9 +1,9 @@
 {
-    "version":  "0.18.7",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.7/Tachuller.pck",
-    "sha256":  "4ac22bc746a356445e8265506cac1d7c322b7d7d389269271f6d815458ab1355",
-    "sig":  "PuGPg3OePeZokSnWhtxzdjvs9X5sme1Ic3F5Me9Aa8Z3SDWfVjwq8H+R+O1Y0efo3cogS0FB022MsbsM9B0xLpX7Q9R80MSQqzHM/VmFgYFT8TBIW22fasOqusVFGkK2ZA5wNi+5CdDQus3rGorFSyqWBK6fzfYciW3hE/hJWvCUjUxzlseo42YJ7vYbujLAWphj09PaZT0aJz91oZ+P0boBpy1LCNAqBtgutUkyykae2HppfUynkb0HzkAiOHEGKMyo0QPFGF9pb7ntsX+li8rh1vgfyK9mFUsQkTlaQuALJY0o2tSijKotpnzDExAzSOJjbdvwNCTHtlPiDN049u9dYKSrqM3vJcIFJr40DQnLkEJSohJgGcrDuC/FCqHXU+DfUGA1Z6whe0QIIDLClp9Uxlf8S1b4bhwkLntKg7tjW0syhqd+wdvp8JneowghvoUTP9mjY71l8IlOBHnd8K+l7ooHFjAQDX2rMWc2WTrVTVpC1qvMtGQ1OVQG44Fi",
-    "size":  10662012,
-    "notes":  "- Dans le PDF pour validation, les visuels sont à la fin, entiers et dans leur format, avec leur nom. Ils ne sont plus recadrés.\r\n- Préparer le PDF ne compte plus comme un envoi : tu peux le refaire autant que tu veux. Clique « C\u0027est envoyé » quand il part pour de vrai.\r\n- Deux nouveaux compagnons pour le petit carnet : un quetzalcoatlus à poser sur la tête et un mosasaure.",
+    "version":  "0.18.8",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.8/Tachuller.pck",
+    "sha256":  "d36b26136d7ea8969b5e7f2a7b0c36c63cfbc9e442b0b89f6f4c8e9e82f9dd03",
+    "sig":  "c+/9d6cr1pejtFgZagBoaFKM386k3yOcre0T+2EH6KCEE8XdLMp0WRUkUA7kKz5BSqGl/R0JQf0sh1g0RSYB3X709CLAY0s9UZTjHE1ZDzKlfjm0sWy5uls0UKpATQK4O20dWlyNVjam2zy/0ZlWUxZhjDh3yHOoZjs6v29iwUUx+d8FhruVbaaHjVQGAWssmHt8wu0gGP95HeMXQuax6S316VDjd7uJSsZPQp77Az4M56g+k24Rzdvv57j6pAYJ8KPzguunlN4/N55hyQZawETq5KcCq2u7Mo/o1yOX6yRNF4g1sbCCywduyhOs3IKhZ2KJdXJIVw2npYn3kHZ9QE8Qu3kny80PHDEtP8CrK2leEV5auSdfZ6/9iuM0AdF5qRLHP4gY/WA4dz7/xnYJmKDAuTE+P1D+4u253e5IIuFyNi7f6ckePv3suB61RkJRaQK8Fnixz8zAbrvR+9z1P0W3IdPV0B6Ok1Dnz4N81gCQyh/kbLKrhbinZEQIqqUV",
+    "size":  10672928,
+    "notes":  "- Nouvelle couverture pour le petit carnet : le Grimoire d\u0027alchimie.\r\n- Au survol d\u0027une carte, un petit rond apparaît devant son titre. Un clic la marque terminée.\r\n- Dans Archives, tu choisis au bout de combien de temps les tâches terminées sont rangées.\r\n- Avant de faire le PDF pour validation, tu choisis les visuels qui partent.\r\n- Plusieurs cartes dans un seul PDF : sélectionne-les avec Ctrl + clic, puis Plus, PDF pour validation.\r\n- Ma journée montre les contenus qui attendent une réponse depuis plus de deux jours.",
     "date":  "2026-12-15"
 }
