@@ -1,9 +1,9 @@
 {
-    "version":  "0.18.6",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.6/Tachuller.pck",
-    "sha256":  "3a369d9c61a97f9068f6cf04a0444b3517b3a5116486ab83e91981f050dbfe3e",
-    "sig":  "wy5fN/s2OoPEbMA+yfDeH0fB/jj+j+kl5IrzEfM43KM6/7+RWixcpBvx3k0J6fVtGYPbvhJ7iHVhMl3NhyCskQJZBD2moqOrOHCzwwABwSsub3UbyZxnVfMFNVkxMntgAGi86vh455gqYN9X3Bcs2oMPKs9yePmFUYMBvl/a23OkYzn5U/E9pKPJhbGc4SMd1Hnh0AK17P1jvfv2O1Sv34egCbWGHOFxEIfuXD5ecP35cBqKP1JHPcFU9egWh0NPq38ohn84Up8ZmKMw/uzdrbt5c8YKduelZ0iiCkMkoD7nRWGgzS4DSPtRtFdX17fWCeO3PPz5jH9VpCuzuQZmozXHIrSWz1OnVjWWOm12hQ8bX9Zo1lphMvx7Q5wxzZruqJcQAmMaCNm+uIDMScCTi5gwwL4Ssuq2UXm9FuYT9/cOftDtDgylbHabdvl80mQsjSjf/e1BJv2KMvHAD1NSXdic2fMdkkS1zyBO+iCARA3gT6R16A2DkSiSH/4JqOM3",
-    "size":  10194688,
-    "notes":  "- Les rappels qui tombent au même moment arrivent ensemble, en un seul message.\r\n- Le lundi, les priorités finies de la semaine d\u0027avant passent dans « Terminé ». Celles qui restent sont marquées « de la semaine dernière ».\r\n- Dans une notification de rappel, « Demain matin » repousse au prochain matin, à 9 h.\r\n- Le matin, le bonjour arrive d\u0027abord et résume tout. La fenêtre des priorités vient après.",
+    "version":  "0.18.7",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.7/Tachuller.pck",
+    "sha256":  "4ac22bc746a356445e8265506cac1d7c322b7d7d389269271f6d815458ab1355",
+    "sig":  "PuGPg3OePeZokSnWhtxzdjvs9X5sme1Ic3F5Me9Aa8Z3SDWfVjwq8H+R+O1Y0efo3cogS0FB022MsbsM9B0xLpX7Q9R80MSQqzHM/VmFgYFT8TBIW22fasOqusVFGkK2ZA5wNi+5CdDQus3rGorFSyqWBK6fzfYciW3hE/hJWvCUjUxzlseo42YJ7vYbujLAWphj09PaZT0aJz91oZ+P0boBpy1LCNAqBtgutUkyykae2HppfUynkb0HzkAiOHEGKMyo0QPFGF9pb7ntsX+li8rh1vgfyK9mFUsQkTlaQuALJY0o2tSijKotpnzDExAzSOJjbdvwNCTHtlPiDN049u9dYKSrqM3vJcIFJr40DQnLkEJSohJgGcrDuC/FCqHXU+DfUGA1Z6whe0QIIDLClp9Uxlf8S1b4bhwkLntKg7tjW0syhqd+wdvp8JneowghvoUTP9mjY71l8IlOBHnd8K+l7ooHFjAQDX2rMWc2WTrVTVpC1qvMtGQ1OVQG44Fi",
+    "size":  10662012,
+    "notes":  "- Dans le PDF pour validation, les visuels sont à la fin, entiers et dans leur format, avec leur nom. Ils ne sont plus recadrés.\r\n- Préparer le PDF ne compte plus comme un envoi : tu peux le refaire autant que tu veux. Clique « C\u0027est envoyé » quand il part pour de vrai.\r\n- Deux nouveaux compagnons pour le petit carnet : un quetzalcoatlus à poser sur la tête et un mosasaure.",
     "date":  "2026-12-15"
 }
