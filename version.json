@@ -1,9 +1,9 @@
 {
-    "version":  "0.18.5",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.5/Tachuller.pck",
-    "sha256":  "1af97a6e7ab9dbd7e5d7983fd04ea4ca2dd764152ebb2fd1cf91594511f89dc7",
-    "sig":  "EtxdPKa+vWF3nDgczNJDf0yP0gsQcQTKto5Fpus9eQTzCGwOdR8XxS+vNBQIsS2Cu4OUfr/tEz1A/r/SwcJ10y5LQ/+iyfxlQjQ81R8LY15TCTSMBGGzQnTpmA2SBF3sStZQDUAbv71af9PkjNavXkBdt+JwvhY/Rvc1xBi5NlrfULbmH+XBv31qQfJ4SGG3AuLB0mR98IuKJwP6iSb5EGeEGjbkI1Jngx4x/z9dmsOIorplhJx3h3JhIylv0d4NTqzjU19cgIqqYYAjR9eeqGI+mLryaHPrNpTQI/cJrMBWqOfAwmB/V/RqUmHgnJDNVXOkpeNQu+q48wzgIhHQ/9ZQi1h0Gj0g6k3ySCY3Od+4PJSWne0b+QL6cYNs96M7ZDRQ1PI/53jieuQADcW30o7J6R+1fJDBZZjZjf0NgBxINapbJ3ICQCpDKdPyc0SXEFETCP7Lmgn9TDTdyVnBYYTRdNQsUKcvCJwGPXqoNzriUByr28K8DDohjBsKS4dm",
-    "size":  10190224,
-    "notes":  "- Une carte mise dans « Pour demain » remonte toute seule en haut de « À faire » le jour venu.\r\n- Plusieurs rappels à la même heure arrivent en une seule notification, avec la liste des cartes.",
+    "version":  "0.18.6",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.6/Tachuller.pck",
+    "sha256":  "3a369d9c61a97f9068f6cf04a0444b3517b3a5116486ab83e91981f050dbfe3e",
+    "sig":  "wy5fN/s2OoPEbMA+yfDeH0fB/jj+j+kl5IrzEfM43KM6/7+RWixcpBvx3k0J6fVtGYPbvhJ7iHVhMl3NhyCskQJZBD2moqOrOHCzwwABwSsub3UbyZxnVfMFNVkxMntgAGi86vh455gqYN9X3Bcs2oMPKs9yePmFUYMBvl/a23OkYzn5U/E9pKPJhbGc4SMd1Hnh0AK17P1jvfv2O1Sv34egCbWGHOFxEIfuXD5ecP35cBqKP1JHPcFU9egWh0NPq38ohn84Up8ZmKMw/uzdrbt5c8YKduelZ0iiCkMkoD7nRWGgzS4DSPtRtFdX17fWCeO3PPz5jH9VpCuzuQZmozXHIrSWz1OnVjWWOm12hQ8bX9Zo1lphMvx7Q5wxzZruqJcQAmMaCNm+uIDMScCTi5gwwL4Ssuq2UXm9FuYT9/cOftDtDgylbHabdvl80mQsjSjf/e1BJv2KMvHAD1NSXdic2fMdkkS1zyBO+iCARA3gT6R16A2DkSiSH/4JqOM3",
+    "size":  10194688,
+    "notes":  "- Les rappels qui tombent au même moment arrivent ensemble, en un seul message.\r\n- Le lundi, les priorités finies de la semaine d\u0027avant passent dans « Terminé ». Celles qui restent sont marquées « de la semaine dernière ».\r\n- Dans une notification de rappel, « Demain matin » repousse au prochain matin, à 9 h.\r\n- Le matin, le bonjour arrive d\u0027abord et résume tout. La fenêtre des priorités vient après.",
     "date":  "2026-12-15"
 }
