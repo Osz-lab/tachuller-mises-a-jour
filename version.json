@@ -1,9 +1,9 @@
 {
-    "version":  "0.18.4",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.4/Tachuller.pck",
-    "sha256":  "a02ab39cba284c34e2f2c981686204e722352c10ba395d19d9790ef8f1884239",
-    "sig":  "afW5ilgZ3XwQdHja6ENbVM7uddYZfJrQ5Iw0DLWt+GJfBdO5iusEU8EGZ3VU/uUim8gyDv4OUb7B2UT6rC6pD1zDIEK6otKVY2F6hbRSWdL4yKcSDD7C5iS/yLSgD1Mo5c5isjfi50IBmIjb/J2/uq97u/RHeWtub2BWzQAAldql6SyH3qiLRKjkOljEkACpXqSABuD1OJjZJ8feM1jw8NAt6K9T+np8ql191CWR+vMe+krC9X2E4iS1TqMlsGmM1w0TXrH0/gMsJ927xXzJEJvmA+9xME/iSo0pOJgnMJUN5t1peGASFe1K7joojRcUVktN/rsRtMt/kj/UqscI1/Up1dgIFmlYHNbx1xFbhWVxdZWm36L8TuUWe41vOvx66xXuTY65butVjIfLIUvBrdOoU3DFdCQy4LyhoKhw+NX1RdQwcS9pJvs0i8uDp/uStgBZhJGw2eSQKDBcemXL7o5+KOJUnb97IDtVt2Banl+CR32UYCbZRbCCZyREa9xN",
-    "size":  10187632,
-    "notes":  "- Dans une checklist, passe la souris sur une ligne : « en carte » en fait une vraie carte, juste en dessous.\r\n- Dans une carte, « Notes » s\u0027appelle maintenant « Commentaires ». Tu peux corriger un commentaire déjà écrit, il garde sa date. Ctrl+Entrée l\u0027ajoute.\r\n- Un commentaire commencé n\u0027est plus perdu si tu fermes la carte sans l\u0027ajouter.",
-    "date":  "2026-12-14"
+    "version":  "0.18.5",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.5/Tachuller.pck",
+    "sha256":  "1af97a6e7ab9dbd7e5d7983fd04ea4ca2dd764152ebb2fd1cf91594511f89dc7",
+    "sig":  "EtxdPKa+vWF3nDgczNJDf0yP0gsQcQTKto5Fpus9eQTzCGwOdR8XxS+vNBQIsS2Cu4OUfr/tEz1A/r/SwcJ10y5LQ/+iyfxlQjQ81R8LY15TCTSMBGGzQnTpmA2SBF3sStZQDUAbv71af9PkjNavXkBdt+JwvhY/Rvc1xBi5NlrfULbmH+XBv31qQfJ4SGG3AuLB0mR98IuKJwP6iSb5EGeEGjbkI1Jngx4x/z9dmsOIorplhJx3h3JhIylv0d4NTqzjU19cgIqqYYAjR9eeqGI+mLryaHPrNpTQI/cJrMBWqOfAwmB/V/RqUmHgnJDNVXOkpeNQu+q48wzgIhHQ/9ZQi1h0Gj0g6k3ySCY3Od+4PJSWne0b+QL6cYNs96M7ZDRQ1PI/53jieuQADcW30o7J6R+1fJDBZZjZjf0NgBxINapbJ3ICQCpDKdPyc0SXEFETCP7Lmgn9TDTdyVnBYYTRdNQsUKcvCJwGPXqoNzriUByr28K8DDohjBsKS4dm",
+    "size":  10190224,
+    "notes":  "- Une carte mise dans « Pour demain » remonte toute seule en haut de « À faire » le jour venu.\r\n- Plusieurs rappels à la même heure arrivent en une seule notification, avec la liste des cartes.",
+    "date":  "2026-12-15"
 }
