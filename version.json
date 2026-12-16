@@ -1,9 +1,9 @@
 {
-    "version":  "0.18.8",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.8/Tachuller.pck",
-    "sha256":  "d36b26136d7ea8969b5e7f2a7b0c36c63cfbc9e442b0b89f6f4c8e9e82f9dd03",
-    "sig":  "c+/9d6cr1pejtFgZagBoaFKM386k3yOcre0T+2EH6KCEE8XdLMp0WRUkUA7kKz5BSqGl/R0JQf0sh1g0RSYB3X709CLAY0s9UZTjHE1ZDzKlfjm0sWy5uls0UKpATQK4O20dWlyNVjam2zy/0ZlWUxZhjDh3yHOoZjs6v29iwUUx+d8FhruVbaaHjVQGAWssmHt8wu0gGP95HeMXQuax6S316VDjd7uJSsZPQp77Az4M56g+k24Rzdvv57j6pAYJ8KPzguunlN4/N55hyQZawETq5KcCq2u7Mo/o1yOX6yRNF4g1sbCCywduyhOs3IKhZ2KJdXJIVw2npYn3kHZ9QE8Qu3kny80PHDEtP8CrK2leEV5auSdfZ6/9iuM0AdF5qRLHP4gY/WA4dz7/xnYJmKDAuTE+P1D+4u253e5IIuFyNi7f6ckePv3suB61RkJRaQK8Fnixz8zAbrvR+9z1P0W3IdPV0B6Ok1Dnz4N81gCQyh/kbLKrhbinZEQIqqUV",
-    "size":  10672928,
-    "notes":  "- Nouvelle couverture pour le petit carnet : le Grimoire d\u0027alchimie.\r\n- Au survol d\u0027une carte, un petit rond apparaît devant son titre. Un clic la marque terminée.\r\n- Dans Archives, tu choisis au bout de combien de temps les tâches terminées sont rangées.\r\n- Avant de faire le PDF pour validation, tu choisis les visuels qui partent.\r\n- Plusieurs cartes dans un seul PDF : sélectionne-les avec Ctrl + clic, puis Plus, PDF pour validation.\r\n- Ma journée montre les contenus qui attendent une réponse depuis plus de deux jours.",
-    "date":  "2026-12-15"
+    "version":  "0.18.9",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.9/Tachuller.pck",
+    "sha256":  "c746f00ac4944936cacd0c7d7d7556107d075a8fc292389af376172dd9514cf8",
+    "sig":  "SlX+KFrxm6w/bV8rAn1ZI76aAwwFJXPeO4Exk2sfeWJI/7DREDq5i/sxnNwZDj/DKKWe76zMsvg2d1NrCssLGGLjEYVqwhtPUQ0NCW8MqhmxX0rYG27ssaOu98Lv/tYJ6EvOYC/fXS8LIkSJsIKun0Qj98VELRIvhM18ksRPfxdq70YYIkPt1K0ODZQ19CKXqagKqP0HO6GsF6L0ofv0sBiEz5ODoMJT0LqeQvh+nqfR4IvyTQytC1veldmj0KElU3638chSAGtuQc6Z60+z4CmKeYN/070Du9488AYN+PKiTqpCWDB09yJtJmThmgOndWfkCYHhRv2dlpcGoNAX+CuAzHLvAlRd6ab+4BASCeGkv65L9FCAY2wV1WPtcCMLjsMDcEc+9kouFtZz9G368XgxM5wTkQjOp4NfQLxDw8rn1oq7Xj5TDsEAbm9Pr+O78GtfQYYhBqkgFmCVX7pOqkRjklGywSrFEipTc1YlQiiZsGIDNgKijcdaeEsqd/Sw",
+    "size":  10673680,
+    "notes":  "- Le petit rond pour terminer une carte ne clignote plus quand la souris passe dessus.",
+    "date":  "2026-12-17"
 }
