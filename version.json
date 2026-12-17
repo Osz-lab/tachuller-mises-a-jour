@@ -1,9 +1,9 @@
 {
-    "version":  "0.18.9",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.9/Tachuller.pck",
-    "sha256":  "c746f00ac4944936cacd0c7d7d7556107d075a8fc292389af376172dd9514cf8",
-    "sig":  "SlX+KFrxm6w/bV8rAn1ZI76aAwwFJXPeO4Exk2sfeWJI/7DREDq5i/sxnNwZDj/DKKWe76zMsvg2d1NrCssLGGLjEYVqwhtPUQ0NCW8MqhmxX0rYG27ssaOu98Lv/tYJ6EvOYC/fXS8LIkSJsIKun0Qj98VELRIvhM18ksRPfxdq70YYIkPt1K0ODZQ19CKXqagKqP0HO6GsF6L0ofv0sBiEz5ODoMJT0LqeQvh+nqfR4IvyTQytC1veldmj0KElU3638chSAGtuQc6Z60+z4CmKeYN/070Du9488AYN+PKiTqpCWDB09yJtJmThmgOndWfkCYHhRv2dlpcGoNAX+CuAzHLvAlRd6ab+4BASCeGkv65L9FCAY2wV1WPtcCMLjsMDcEc+9kouFtZz9G368XgxM5wTkQjOp4NfQLxDw8rn1oq7Xj5TDsEAbm9Pr+O78GtfQYYhBqkgFmCVX7pOqkRjklGywSrFEipTc1YlQiiZsGIDNgKijcdaeEsqd/Sw",
-    "size":  10673680,
-    "notes":  "- Le petit rond pour terminer une carte ne clignote plus quand la souris passe dessus.",
+    "version":  "0.18.10",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.10/Tachuller.pck",
+    "sha256":  "058539a2068ffcfcaf6d37124c9a8134ff0e84e937d98704ececb4d5532fef7e",
+    "sig":  "HxBqQaZb0IsU/hNBo6U/cC64Fr9MH7z7PptzWKrKQY0FQMRFQ/OuBFaGK1/XpTVrsG6f7NXKqIzmyYkIjbAZzjr5AKc7VBTfefA9JwfQv3FdbVL8MQRsdakZc4FI3lyc2L/MKiZCpCA1zfnyGIA9XPMlfUrLHSYadOVy6Q61t2jMFpz8r1OyPTuaemYGiuoFfo2EgwqXQnaVactYWCs64akaulC+DS8y3Vd+y/IgDqFVcIFpdUaKgP6/EkHxDnns0NvFb6g7rWVo2luZnZ8IC8ZnJ4IA76Fg3wihm6Txp3SGObowsraNq1d7A+J5MIqSsioO6iXRZmOSQXmQoyBpDa9LpZOS3jNnQ1rMEk+EolkUga55UZDR6scNFsnnsyZZHI00PUBaSJkl8ZuENB+u8VEAFHcUvBVQsWW5BcKybXK4FZQ0Djtio7fqR24y60pa41eRzeIEHFHq+V4XJ+PgA3yONk6iy4PvlIlw4phbPDxPDcJR6mQN9oD1RuUsIU8I",
+    "size":  10674880,
+    "notes":  "- Un clic sur une notification n\u0027ouvre plus de fenêtre en plus quand Tachüller est déjà ouvert.",
     "date":  "2026-12-17"
 }
