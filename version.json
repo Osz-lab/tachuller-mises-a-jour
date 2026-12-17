@@ -1,9 +1,9 @@
 {
-    "version":  "0.18.10",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.18.10/Tachuller.pck",
-    "sha256":  "058539a2068ffcfcaf6d37124c9a8134ff0e84e937d98704ececb4d5532fef7e",
-    "sig":  "HxBqQaZb0IsU/hNBo6U/cC64Fr9MH7z7PptzWKrKQY0FQMRFQ/OuBFaGK1/XpTVrsG6f7NXKqIzmyYkIjbAZzjr5AKc7VBTfefA9JwfQv3FdbVL8MQRsdakZc4FI3lyc2L/MKiZCpCA1zfnyGIA9XPMlfUrLHSYadOVy6Q61t2jMFpz8r1OyPTuaemYGiuoFfo2EgwqXQnaVactYWCs64akaulC+DS8y3Vd+y/IgDqFVcIFpdUaKgP6/EkHxDnns0NvFb6g7rWVo2luZnZ8IC8ZnJ4IA76Fg3wihm6Txp3SGObowsraNq1d7A+J5MIqSsioO6iXRZmOSQXmQoyBpDa9LpZOS3jNnQ1rMEk+EolkUga55UZDR6scNFsnnsyZZHI00PUBaSJkl8ZuENB+u8VEAFHcUvBVQsWW5BcKybXK4FZQ0Djtio7fqR24y60pa41eRzeIEHFHq+V4XJ+PgA3yONk6iy4PvlIlw4phbPDxPDcJR6mQN9oD1RuUsIU8I",
-    "size":  10674880,
-    "notes":  "- Un clic sur une notification n\u0027ouvre plus de fenêtre en plus quand Tachüller est déjà ouvert.",
+    "version":  "0.19.0",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.19.0/Tachuller.pck",
+    "sha256":  "9e13f8a39a419be9da474fc0a50e3ab92615be54f56e4fb87825ed615446e4b7",
+    "sig":  "Ug1z6r3a0PSyKiovrYfGkcM42eh7y4N6vhq9/N/5Kz5wyIYzmy8vmt0L1Ofj0sdJchgOJZ9VgITfjWOirdGqaoGHpgnbclcygFXMwlfpRjPs29zm8SNwcinz1ybg+K6fhnzct7OpfT/EZGZMY3MbrR6LYbbbD9+hELHNnTaxNHV5zk0nwUeqJGcw1HZw2tybI0vqUfAdFXU46j4iyWcpf5Xumk0yhELQGb7KQvB7olQ5rnqOZ4C293f7IdersKAaeMmR/CbCs6P/yrYn6yWRKav45fWkbkd3zjcgoJoCwwTVb8N64TtO3XwGk3PFRORU0M7+pZIsm60YihCl7EgeXlcrjrVC1rMuHIElg/g8KGt4k0bZm1fGVQUbwJOQ4uAI0EcGUP95DS0Vf98ZDDMtEKvBNK1M173/1JfL/hBuCuONmrNnd8795bBfxHwv4LXbr2ZLyYyou1C20EF9iP42iBaCHSLO4u6uV/ZQzTLMEp6OsUV0MD9IS9FfWGWXs5uV",
+    "size":  11850552,
+    "notes":  "- En haut, « Début de réunion » coupe les notifications. « Fin de réunion » les remet, et les rappels mis de côté arrivent d\u0027un coup.\n- Le carnet a un nouveau rayon : le bandeau du haut de la fenêtre. Prunier, glycine, érable, citronnier, pin enneigé, lanternes, nuit étoilée, une guirlande pour Noël, et Michette avec ses chats.\n- Cinq nouvelles tenues pour le petit carnet : cuir de voyage, washi aux vagues, couronne de fleurs, post-it collés et la médaille d\u0027employée du mois.\n- Ouvrir Tachüller rapporte 20 pétales, une fois par jour.\n- Un ticket cadeau t\u0027attend dans le carnet : une tenue ou un bandeau au choix, offert.\n",
     "date":  "2026-12-17"
 }
