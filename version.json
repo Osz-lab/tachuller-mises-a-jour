@@ -1,9 +1,9 @@
 {
-    "version":  "0.19.0",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.19.0/Tachuller.pck",
-    "sha256":  "9e13f8a39a419be9da474fc0a50e3ab92615be54f56e4fb87825ed615446e4b7",
-    "sig":  "Ug1z6r3a0PSyKiovrYfGkcM42eh7y4N6vhq9/N/5Kz5wyIYzmy8vmt0L1Ofj0sdJchgOJZ9VgITfjWOirdGqaoGHpgnbclcygFXMwlfpRjPs29zm8SNwcinz1ybg+K6fhnzct7OpfT/EZGZMY3MbrR6LYbbbD9+hELHNnTaxNHV5zk0nwUeqJGcw1HZw2tybI0vqUfAdFXU46j4iyWcpf5Xumk0yhELQGb7KQvB7olQ5rnqOZ4C293f7IdersKAaeMmR/CbCs6P/yrYn6yWRKav45fWkbkd3zjcgoJoCwwTVb8N64TtO3XwGk3PFRORU0M7+pZIsm60YihCl7EgeXlcrjrVC1rMuHIElg/g8KGt4k0bZm1fGVQUbwJOQ4uAI0EcGUP95DS0Vf98ZDDMtEKvBNK1M173/1JfL/hBuCuONmrNnd8795bBfxHwv4LXbr2ZLyYyou1C20EF9iP42iBaCHSLO4u6uV/ZQzTLMEp6OsUV0MD9IS9FfWGWXs5uV",
-    "size":  11850552,
-    "notes":  "- En haut, « Début de réunion » coupe les notifications. « Fin de réunion » les remet, et les rappels mis de côté arrivent d\u0027un coup.\n- Le carnet a un nouveau rayon : le bandeau du haut de la fenêtre. Prunier, glycine, érable, citronnier, pin enneigé, lanternes, nuit étoilée, une guirlande pour Noël, et Michette avec ses chats.\n- Cinq nouvelles tenues pour le petit carnet : cuir de voyage, washi aux vagues, couronne de fleurs, post-it collés et la médaille d\u0027employée du mois.\n- Ouvrir Tachüller rapporte 20 pétales, une fois par jour.\n- Un ticket cadeau t\u0027attend dans le carnet : une tenue ou un bandeau au choix, offert.\n",
+    "version":  "0.19.1",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.19.1/Tachuller.pck",
+    "sha256":  "0dbc20ee3c1303249ecff2279bfee3044c301e3f0c845a27b8f733694aa6c989",
+    "sig":  "LtACdEtnZf6o4t5QYfAKTn0O+9Nlfj6l3mvvQNG0hw1/OkXUqvwBCIzL4oFWFxjHO6aw+VKZ6OSnZoALpyNE1B2MmY/lnpAKmhiG7JjTpcbCQ/IfgFgjem+DpUQohihba4/I5LxorLKvcNNLPELYd0Y/j5aG/3I4HQdfmw/LmgMZLJS9I3oGokDccBGiz9EdyAlMpY0nu/JGLFyCzQkl7EP99q3gEzaFpM4wf0Zai1QSLD6w6j2KAEdO/CNLmTKiiC2jPBpof9pErvqyt1thdlzrriZnuSEi5WfBZNtQyYdskCMdstxXoJ6+GmtEsflRsI3bakRVHGl6vUq74qtO1M/CoxaUGpNaslHSDoGcfSEarVhXSRsB1CNm4BxY8WIrD1dLec0k7E8+DUY/atvp75UHhi9rkjCThV/sMv5jjpxSs34in2lObDevJQoPjW+Hqe0V8LPFQwAYkdxPimYta4QRUFCK1/PP+Kl69wgmGtnClEoLqrsLQ7aZQrwRZSiI",
+    "size":  11853272,
+    "notes":  "- Les pétales rapportent 40 % de plus : 14 par tâche finie, 28 à la première ouverture du jour, 70 pour toutes les priorités de la semaine.\n- Si Tachüller n\u0027arrive pas à enregistrer tes tâches (disque plein, fichier bloqué), il le dit et réessaie toutes les 30 secondes.\n- Avant de joindre un très gros fichier, un message prévient que la copie peut prendre quelques secondes.\n- Fermer un post-it pendant qu\u0027un menu est ouvert ne dérègle plus les menus.\n- Sur une petite fenêtre, la date du calendrier et le petit carnet en haut à droite ne sont plus coupés.\n",
     "date":  "2026-12-17"
 }
