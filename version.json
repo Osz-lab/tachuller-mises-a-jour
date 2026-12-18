@@ -1,9 +1,9 @@
 {
-    "version":  "0.19.2",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.19.2/Tachuller.pck",
-    "sha256":  "f548b065f9da78a2c03b722d246820e3b15e776aea4f32ad3cc24953190c1675",
-    "sig":  "sRzzQK28+3LCahmvU0Ofq50Uv6CKMPRqH1410CSLCBrmK0NZMxE7inqVAp1pkVfVNdFnifPoGcDmm/N2GeecIkIIJCzFH7tS26MUqOgncSsH3SLq8EfbVYTlTiFa40wF1rbzecL0FTPbdLOqB8ZNwsuPF6LMvarY2LLoA2wPMxi//7etWHttk2Z4xmRlQFTakioDc4yvC/OXW6eU6IGP3rZu1NmvOmEsf4TY+a+iiCWPHQrCVwJHX9bE6ilcHi8Fb6706iVnoKwyid9jQEpAl/7DE6hGZETTnyW22IFr9YCelBgI2REqhkIIKViNSv/y2VezKxOJtnUvAwZ1CIza3MYPDUJtxLtK7EICCWKdlQ1MkMlxVVIp4E5P4KFA46J1QC2WeHCeyCbDtXU5KE9LP3bpsvde93pJBB9BwWiQmEtcypeDVcRp5z5WKVeA5WW6FO10HhGrlVUwBsBkBcI5e8lrBidMphbs8gOlqGbWjyqDM31A98ssuIL6tE36HqLU",
-    "size":  11885280,
-    "notes":  "C:\\Users\\furio\\AppData\\Local\\Temp\\claude\\notes_0192.txt",
-    "date":  "2026-12-18"
+    "version": "0.19.2",
+    "pck_url": "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.19.2/Tachuller.pck",
+    "sha256": "f548b065f9da78a2c03b722d246820e3b15e776aea4f32ad3cc24953190c1675",
+    "sig": "sRzzQK28+3LCahmvU0Ofq50Uv6CKMPRqH1410CSLCBrmK0NZMxE7inqVAp1pkVfVNdFnifPoGcDmm/N2GeecIkIIJCzFH7tS26MUqOgncSsH3SLq8EfbVYTlTiFa40wF1rbzecL0FTPbdLOqB8ZNwsuPF6LMvarY2LLoA2wPMxi//7etWHttk2Z4xmRlQFTakioDc4yvC/OXW6eU6IGP3rZu1NmvOmEsf4TY+a+iiCWPHQrCVwJHX9bE6ilcHi8Fb6706iVnoKwyid9jQEpAl/7DE6hGZETTnyW22IFr9YCelBgI2REqhkIIKViNSv/y2VezKxOJtnUvAwZ1CIza3MYPDUJtxLtK7EICCWKdlQ1MkMlxVVIp4E5P4KFA46J1QC2WeHCeyCbDtXU5KE9LP3bpsvde93pJBB9BwWiQmEtcypeDVcRp5z5WKVeA5WW6FO10HhGrlVUwBsBkBcI5e8lrBidMphbs8gOlqGbWjyqDM31A98ssuIL6tE36HqLU",
+    "size": 11885280,
+    "notes": "- Dans le Plan, les réseaux ont leur logo : calendrier, fiche du jour, récap et présentation. Site web, newsletter, blog et SMS s'ajoutent à la liste.\n- Une campagne peut avoir des phases (Teasing, Lancement, Relance). Ses tâches se rangent dedans, et chaque phase se renomme, se déplace ou se supprime.\n- Le récap se replie par mois ou par thématique. Les campagnes du mois sont en haut, et un losange marque les actions qui en font partie.\n- Importer une sauvegarde du Plan en page web reprend aussi ses campagnes et leurs phases. L'export les remet dans le même format.",
+    "date": "2026-12-18"
 }
