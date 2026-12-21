@@ -1,9 +1,9 @@
 {
-    "version":  "0.19.4",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.19.4/Tachuller.pck",
-    "sha256":  "8fcc2c6e6c1239a6058f7ef60f43b2ca726dc5e01ed13a108c7f4436b451e9df",
-    "sig":  "UZEXi3pCXy3fjr/bfvHKuE3lh5E+LGOFmLAAL/uctYV/1mX2clySmCCGFLkI8qNEdgBEOT+4jh5j4D3CFeqNqQfGJbHhuD/TfZL28SmYHYBwL0V2918XW8GGi5hIIbVxih4ludrvLx2HIY69T/AGI7F7UdtpxNlykvCNsPxjbZk1aiLXf7+ZenOTfg65KShX/0N9mkKUf19dj+0hwgEmmfXKujNCffj0CRzvnSIGebeOL3PjGF0kS2t2fzg/JlCQi7NEds1+NGlnkUqGnXpbstLsGaHmL0mQPL/CSziquYn7m4hgxPnnecBF0h/rP21QPDhd9W/5oxja/plThh3zjpI/NK+2Yko1xZ4WwUxTK8ic4+UwSrCk0dyQHcSADpDwKj2WxAXta0Q1xsKchE5jm7U00M0oUs5p0d1ASnwIsPELA3MEjIn13TGhDmmCNSHX6KpK/bSUJKeIRqShPXTtLuRPo8SJmJwp9JBMqJvXiwUq3SA3NNMZqiMLR0xNClGG",
-    "size":  11890572,
-    "notes":  "- Les statuts (idée, planifié, en cours, réalisé) ne s\u0027affichent plus dans le Plan.\r\n- Les campagnes rangées en « Sans thématique » par un ancien import redeviennent des campagnes.\r\n- Réimporter la sauvegarde du Plan en page web remet les réseaux qui manquaient, comme le site web, la newsletter ou les SMS.\r\n- À gauche du calendrier, chaque thématique se déplie, et les titres des actions s\u0027affichent en entier.",
+    "version":  "0.19.5",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.19.5/Tachuller.pck",
+    "sha256":  "d9e6b201672d1836a22246b990c9865c92df4722d4daa89c4b9a26539d401dd0",
+    "sig":  "SvpxkGlyB4iYHxUZ/Lgjmxnbcx69VVk/Ih0iAHX1e67/+NrsS/QwCeJ6Iyz9/AKzhPV5ldGWF91m7KS0VmVfB/yaWDoq4zUJT3EaW+1OSs8hhL8trsDHzGNkDi37s8DI5Xcsea4/DeZ+eQL/f+ErLMdxW/BngFZKco1+83qPd6U2cbYXfm6NGZ4UKTsJEfrK9gGE0aVDkMVhkIb/DsvnMYiUgyGAijyzNgY2/08dwLaA8XXg+XoP71OMfjovYFTMwSXhDL8G5TB1HNDod+jcy3tm+h2vVBTQaVvD4ZdLQcL7mSHU5aYg7OK8ozHcBwwGROO60w5N/pKskizusAyU7eSKyqrD14vuYUkkIgSyhkB8qWD0u9PwLBsmnv9/N5GkdH7WrlT+aRjbSzYBxhPKa6erwtTq6Qm0f38qFzgnkrxymlX+Ss/jsb5yOb2muW1CokoOEhltXHs5rwwZa/H0+8DCoHprgPRxdHkrU8l6ZWQSdwGKeyZRDNivl0qDmjQa",
+    "size":  11890924,
+    "notes":  "- Dans le calendrier du Plan, les logos des réseaux s\u0027affichent sans fond de couleur.",
     "date":  "2026-12-21"
 }
