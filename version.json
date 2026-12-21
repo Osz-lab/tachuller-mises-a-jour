@@ -1,9 +1,9 @@
 {
-    "version":  "0.19.3",
-    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.19.3/Tachuller.pck",
-    "sha256":  "9ad9ba6e18627179cc6e93440924ca4d1495a0c0db512e3361eeb346d9ce855e",
-    "sig":  "GWNFUWwM9kNXbcpkt97GPABMkA/qQU4UOLfANYl22HCOsvIDl1yvrZK8dUv6/nx8BMiHyJa+dQgf1vTpwtx2AOgyOiUIcawCyYyqCPLb63/46luL1JQgLfGq2/XMCaQ/vVrQLXkX+TDRMvbqa3hqgMvKXynjQ1x0sNgJDziQq8Rml5EAG8htn9+XYH7C7t+MWeBTEzA3d3O/d4pBJn2qDhgqKbP0XgWyDAOLREfbwkppd3xRGesmK22ke06FIYNyYqQv5tNBDK8LzBxpV1OXxwsNou9YHqO1ftQRK95liWkEY8AhPUgfhisbkwv5J65kxtgvIG5bfR8b7SYIUi+iasOl2DQFTBY5+lgT4cwGFA+F0eFj2m+IwOFb3y16B3t2K4BY3HSKqcFy7RA+Shqh0Bi8+100kEAbDcikZQw/aQpg3K2P8BKgmehXx6Wv4R8Oi29iiLCQoA0K2FXf56K+saE1k0sSnpWOdrugZ9+uPOFxL0pqv+7A92YU+gsFpwCt",
-    "size":  11887356,
-    "notes":  "- Dans la présentation du Plan, les réseaux de chaque action s\u0027affichent de nouveau, avec leur logo.",
-    "date":  "2026-12-18"
+    "version":  "0.19.4",
+    "pck_url":  "https://github.com/Osz-lab/tachuller-mises-a-jour/releases/download/v0.19.4/Tachuller.pck",
+    "sha256":  "8fcc2c6e6c1239a6058f7ef60f43b2ca726dc5e01ed13a108c7f4436b451e9df",
+    "sig":  "UZEXi3pCXy3fjr/bfvHKuE3lh5E+LGOFmLAAL/uctYV/1mX2clySmCCGFLkI8qNEdgBEOT+4jh5j4D3CFeqNqQfGJbHhuD/TfZL28SmYHYBwL0V2918XW8GGi5hIIbVxih4ludrvLx2HIY69T/AGI7F7UdtpxNlykvCNsPxjbZk1aiLXf7+ZenOTfg65KShX/0N9mkKUf19dj+0hwgEmmfXKujNCffj0CRzvnSIGebeOL3PjGF0kS2t2fzg/JlCQi7NEds1+NGlnkUqGnXpbstLsGaHmL0mQPL/CSziquYn7m4hgxPnnecBF0h/rP21QPDhd9W/5oxja/plThh3zjpI/NK+2Yko1xZ4WwUxTK8ic4+UwSrCk0dyQHcSADpDwKj2WxAXta0Q1xsKchE5jm7U00M0oUs5p0d1ASnwIsPELA3MEjIn13TGhDmmCNSHX6KpK/bSUJKeIRqShPXTtLuRPo8SJmJwp9JBMqJvXiwUq3SA3NNMZqiMLR0xNClGG",
+    "size":  11890572,
+    "notes":  "- Les statuts (idée, planifié, en cours, réalisé) ne s\u0027affichent plus dans le Plan.\r\n- Les campagnes rangées en « Sans thématique » par un ancien import redeviennent des campagnes.\r\n- Réimporter la sauvegarde du Plan en page web remet les réseaux qui manquaient, comme le site web, la newsletter ou les SMS.\r\n- À gauche du calendrier, chaque thématique se déplie, et les titres des actions s\u0027affichent en entier.",
+    "date":  "2026-12-21"
 }
